@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+    <link rel="stylesheet" href="/Coursehub/public/css/login.css" />
+    <link rel="stylesheet" href="/public/css/navbar.css" />
+</head>
+<body>
+
+<div class="container">
+    <!-- Admin Link -->
+    <div class="admin-login-link">
+        <a href="/admin/admin-login.php" title="Admin Login">
+            <i class="fas fa-user-shield"></i>
+        </a>
+    </div>
+
+    <form class="login-form" method="post" action="/login">
+    <h2>Login</h2>
+
+        <div class="input-container">
+            <i class="fas fa-envelope"></i>
+            <label>
+                <input type="email" name="email" placeholder="Email Address" required>
+            </label>
+        </div>
+
+        <div class="input-container">
+            <i class="fas fa-lock"></i>
+            <label>
+                <input type="password" name="password" placeholder="Password" required>
+            </label>
+        </div>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p class="register-link">
+        Don't have an account?
+        <a href="/CourseHub/public/registerinterest">Become a member here</a>
+    </p>
+</div>
+
+</body>
+</html>
